@@ -1,6 +1,8 @@
 ---
 name: sheep-story
 description: Use when planning, drafting, revising, reviewing, continuity-checking, or organizing fiction; managing SheepStory story data; editing supplied fiction, synopsis, lore, pitches, or author notes for clarity, concision, naturalness, or voice; or explicitly invoking SheepStory for a prose rewrite.
+metadata:
+  version: 0.2.0
 ---
 
 # SheepStory Compatibility Entrypoint
@@ -105,3 +107,5 @@ Explicit approval includes 「可以，開始寫」「照這個寫」「大綱 O
 Make the workflow proportional: remember and reason before writing, without turning every sentence into project management.
 
 Laboratory, advisory, ending-analysis, reveal-analysis, recovery, and extension work remains Markdown-only and contract-only. Consensus, parser output, public-card ratings, player reviews, analytical ending labels, and candidate twists are evidence or proposals, not canon or proof of causality; canonical files remain the single truth source and require explicit authorization for mutation.
+
+Maintenance: follow the canonical `skills/sheep-story/SKILL.md` version check and `skills/sheep-story/SKILL-MAINTENANCE.md` exactly once per session.

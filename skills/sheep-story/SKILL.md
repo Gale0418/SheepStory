@@ -1,6 +1,8 @@
 ---
 name: sheep-story
 description: Use when planning, drafting, revising, reviewing, continuity-checking, or organizing fiction; managing SheepStory story data; editing supplied fiction, synopsis, lore, pitches, or author notes for clarity, concision, naturalness, or voice; or explicitly invoking SheepStory for a prose rewrite. Do not use for poetry-only work, screenplay formatting, pure grammar correction, generic non-fiction without explicit invocation, or real-world harmful operational guidance.
+metadata:
+  version: 0.2.0
 ---
 
 # SheepStory
@@ -609,3 +611,7 @@ For laboratory, advisory, card-audit, ending-analysis, reveal-analysis, recovery
 - `references/story-state-ledgers.md`
 - `references/project-recovery-and-runs.md`
 - `references/pacing-reveal-and-extensions.md`
+
+## Skill updates (optional)
+
+Once per session when this Skill is invoked, if the helper and Python are available and network access is permitted, run `python <skill-root>/scripts/skill_update.py check --automatic` relative to this SKILL.md. Only mention UPDATE_AVAILABLE once; skip errors/offline/no-release and continue the writing task. Never update in the active session. For explicit /update-check, /update, /rollback, /doctor, /upstream-check or channel requests, read SKILL-MAINTENANCE.md. Managed apply and rollback are only for an isolated updater-managed standalone Skill, never the host's plugin cache, a novel project, story files or user memory. For plugin installation, stage a verified release and use the original reviewed plugin installation process; do not overwrite its cache. No telemetry.

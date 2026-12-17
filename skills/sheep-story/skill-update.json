@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "repository": "Gale0418/SheepStory",
+  "skill": "sheep-story",
+  "version": "0.2.0",
+  "mode": "managed",
+  "auto_check": true,
+  "private": false,
+  "tag_prefix": "skill-v",
+  "package_root": "skills/sheep-story",
+  "package_paths": [
+    "SKILL.md",
+    "skill-update.json",
+    "SKILL-MAINTENANCE.md",
+    "LICENSE",
+    "README.md",
+    "scripts/skill_update.py",
+    "references",
+    "style-profiles"
+  ]
+}
