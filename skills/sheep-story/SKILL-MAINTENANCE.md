@@ -28,3 +28,5 @@ Release maintainer: bump skill-update.json and every SKILL.md metadata.version t
 `/update-check`, `/update`, `/rollback`, `/doctor`, `/upstream-check` are skill maintenance intents, not necessarily native slash commands. Read the applicable instructions and do not treat a failed network check as a blocker for normal work.
 
 For plugin users: this bundle is the standalone Skill payload, not the complete Codex plugin. Keep plugin registration and its normal update process separate.
+
+Managed updates compare the release with the verified destination. Use `--allow-current` only to reinstall the same version. Use rollback to restore a backup. Python bytecode caches for existing source files are ignored, but unrelated files block replacement.

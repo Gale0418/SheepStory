@@ -244,4 +244,4 @@ MIT. See `LICENSE`.
 
 ## Skill OTA maintenance
 
-Optional version notices, verified standalone release, managed apply/rollback, Doctor and channels: [skills/sheep-story/SKILL-MAINTENANCE.md](skills/sheep-story/SKILL-MAINTENANCE.md). The plugin cache and story data are never modified by OTA.
+[Update or roll back a managed copy](skills/sheep-story/SKILL-MAINTENANCE.md). Linked checkouts stay untouched.
